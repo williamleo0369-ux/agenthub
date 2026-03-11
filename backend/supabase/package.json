@@ -1,0 +1,13 @@
+{
+  "name": "agenthub-supabase",
+  "version": "1.0.0",
+  "description": "AgentHub Supabase Backend - Edge Functions",
+  "type": "module",
+  "scripts": {
+    "dev": "supabase functions serve",
+    "deploy": "supabase functions deploy"
+  },
+  "dependencies": {
+    "supabase": "^1.150.0"
+  }
+}
